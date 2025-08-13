@@ -7,7 +7,7 @@ import { SmartStrategyFactory } from './factories/smart-strategy.factory';
 import { CommonStrategy } from './strategies/common.strategy';
 import { AppStrategy } from './strategies/app.strategy';
 import { PluginStrategy } from './strategies/plugin.strategy';
-import { WebStrategy } from './strategies/web-chain-info.strategy';
+import { WebStrategy } from './strategies/web.strategy';
 
 // 服务和控制器
 import { StrategyDemoService } from './services/strategy-demo.service';

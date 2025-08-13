@@ -16,7 +16,7 @@ import {
 import { CommonStrategy } from '../strategies/common.strategy';
 import { AppStrategy } from '../strategies/app.strategy';
 import { PluginStrategy } from '../strategies/plugin.strategy';
-import { WebStrategy } from '../strategies/web-chain-info.strategy';
+import { WebStrategy } from '../strategies/web.strategy';
 
 @Injectable()
 export class SmartStrategyFactory implements OnModuleInit {
